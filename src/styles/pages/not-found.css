@@ -1,0 +1,23 @@
+.not-found-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  text-align: center;
+}
+.not-found-title {
+  font-size: 6rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.not-found-text {
+  font-size: 1.5rem;
+  color: var(--color-text-muted, #6b7280);
+  margin-bottom: 2rem;
+}

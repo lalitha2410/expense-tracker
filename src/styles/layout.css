@@ -1,0 +1,32 @@
+.app-shell {
+  min-height: 100vh;
+  background: var(--surface-page);
+}
+
+.app-main {
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 85px 25px;
+  width: 100%;
+  min-width: 0;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: fadeIn 0.35s ease;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.page-hero {
+  padding-bottom: 4px;
+}

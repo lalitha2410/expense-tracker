@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,600&display=swap');
+
+:root {
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  --color-primary: #f4f4f5;
+  --color-secondary: #a1a1aa;
+  --color-muted: #71717a;
+
+  --surface-page: #060608;
+  --surface-nav: #0e0e12;
+  --surface-card: #141418;
+  --surface-elevated: #1a1a20;
+  --surface-hover: #22222a;
+
+  --border-default: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.12);
+
+  --focus-ring: rgba(228, 228, 231, 0.14);
+
+  --color-success: #4ade80;
+  --color-success-soft: rgba(74, 222, 128, 0.14);
+  --color-danger: #f87171;
+  --color-danger-soft: rgba(248, 113, 113, 0.14);
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(251, 191, 36, 0.14);
+
+  --gradient-stats: linear-gradient(
+    135deg,
+    rgba(32, 32, 42, 0.96) 0%,
+    rgba(20, 20, 28, 0.98) 50%,
+    rgba(12, 12, 18, 1) 100%
+  );
+  --gradient-stats-light: linear-gradient(
+    135deg,
+    #f8f9fc 0%,
+    #eceef4 55%,
+    #e2e4ec 100%
+  );
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --transition: 0.18s ease;
+
+  --nav-height: 52px;
+}
+
+[data-theme='light'] {
+  --color-primary: #18181b;
+  --color-secondary: #52525b;
+  --color-muted: #a1a1aa;
+
+  --surface-page: #f4f4f5;
+  --surface-nav: #ffffff;
+  --surface-card: #ffffff;
+  --surface-elevated: #fafafa;
+  --surface-hover: #f0f0f0;
+
+  --border-default: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.14);
+
+  --focus-ring: rgba(24, 24, 27, 0.08);
+
+  --gradient-stats: var(--gradient-stats-light);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 15px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--surface-page);
+  color: var(--color-primary);
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input,
+select,
+textarea {
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--color-primary);
+}
+
+.page-lead {
+  font-size: 13px;
+  color: var(--color-muted);
+  margin-top: 4px;
+  max-width: 46ch;
+}
+
+.underline {
+  text-decoration: underline;
+}
